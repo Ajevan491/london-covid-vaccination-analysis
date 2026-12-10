@@ -6,7 +6,7 @@ I completed this individual project during my Chemistry with Mathematics degree 
 
 The project involved analysing 982 observations using Stata, comparing statistical models and investigating relationships between different variables.
 
-## Tools Used
+## Tools and Statistical Methods
 
 - Stata
 - Exploratory data analysis
